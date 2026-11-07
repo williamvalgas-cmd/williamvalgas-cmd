@@ -1,5 +1,5 @@
 ## Hello 👋
-<h1>🚀 Full Stack Developer | Guilherme Valgas</h1>
+<h1>🚀 Full Stack Developer | William Valgas</h1>
 <br>
 <h2>I'm a DevClub student and currently in JavaScript training</h2>
 <br> 
@@ -10,4 +10,3 @@
 
 
 [![Anurag's GitHub Stats](https://github-stats-extended.vercel.app/api?username=williamvalgas-cmd)](https://github.com/stats-organization/github-stats-extended)
-https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white
