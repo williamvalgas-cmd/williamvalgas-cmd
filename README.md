@@ -1,15 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=William%20Valgas&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Junior%20%26%20Intern&descAlignY=58&descSize=18" width="100%" alt="Banner William Valgas" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=William%20Valgas&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Seja%20Bem-Vindo%20ao%20meu%20Perfil%20!&descAlignY=58&descSize=22" width="100%" alt="Seja Bem-Vindo ao meu Perfil !" />
 
-<img src="https://readme-typing-svg.demolab.com?lines=Seja+Bem-Vindo+ao+meu+Perfil+!&color=36BCF7&size=24&center=true&vCenter=true&width=500&height=50" alt="Seja Bem-Vindo ao meu Perfil !" />
-
-</div>
+### Full Stack Developer | Júnior & Estagiário
 
 </div>
 
 <br>
-
+<div align="center">
+  
 ![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-brightgreen?style=for-the-badge)
 ![Vaga](https://img.shields.io/badge/VAGA-J%C3%9ANIOR%20%7C%20EST%C3%81GIO-blue?style=for-the-badge)
 ![Visitas](https://komarev.com/ghpvc/?username=williamvalgas-cmd&label=Visitas&color=0e75b6&style=for-the-badge)
@@ -18,7 +17,7 @@
 
 ---
 
-## 👋 Sobre mim
+<h1 align="center"> <b>👋 Sobre mim</b> </h1>
 
 Apaixonado por tecnologia e em busca da minha **primeira oportunidade como Desenvolvedor Júnior ou Estagiário**. Estou pronto para aplicar minhas habilidades em projetos reais e contribuir ativamente para o sucesso de um time.
 
@@ -30,7 +29,7 @@ Apaixonado por tecnologia e em busca da minha **primeira oportunidade como Desen
 
 ---
 
-## 🛠️ Tecnologias
+<h2 align="center"> <b>🛠️ Tecnologias</b> </h2>
 
 <div align="center">
 
@@ -43,7 +42,9 @@ Apaixonado por tecnologia e em busca da minha **primeira oportunidade como Desen
 
 </div>
 
-### 🔧 Ferramentas
+<br>
+
+<h2 align="center"><b>🔧 Ferramentas</b></h2> 
 
 <div align="center">
 
@@ -54,23 +55,25 @@ Apaixonado por tecnologia e em busca da minha **primeira oportunidade como Desen
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
+<!-- <br> -->
 
-### 📚 Aprendendo agora
+<h3 align="center"><b>📚 Aprendendo agora</b></h3>
 
 <div align="center">
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 
-
 </div>
 
+<br>
+<br>
 
-## 📊 Estatísticas do GitHub
+<h2 align="center"> 📊 </h2>
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=williamvalgas-cmd&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="180" margin-right="30px" src="https://github-readme-stats.vercel.app/api?username=williamvalgas-cmd&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=williamvalgas-cmd&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br><br>
@@ -85,13 +88,15 @@ Apaixonado por tecnologia e em busca da minha **primeira oportunidade como Desen
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](COLE-AQUI-O-LINK-DO-SEU-LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/william-mateus/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](williamvalgaspro0908@gmail.com)
 
 </div>
 
+<br>
+
 <div align="center">
-  Você tem alguma sugestão para mim? Me contata pelo LinkedIn!
+  <b>Você tem alguma sugestão para mim? Me contata pelo LinkedIn!</b>
 </div>
 
 
